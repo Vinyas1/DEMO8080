@@ -9,8 +9,9 @@ pipeline {
     stages {
             stage('CHECKOUT') { 
             steps { 
-                git 'https://github.com/Vinyas1/DEMO8080.git' 
-            } 
+            git branch: 'main', url: 'https://github.com/Vinyas1/DEMO8080.git'
+
+                            } 
         } 
  
         stage('Build') { 
